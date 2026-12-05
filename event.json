@@ -1,10 +1,10 @@
 {
   "kind": "event",
   "schema": 2,
-  "revision": 1796498446450,
+  "revision": 1796498538916,
   "event": {
     "id": "rehearsal-demo",
     "name": "리허설 예시 대회(가짜 데이터)"
   },
-  "marker": "1796498446450"
+  "marker": "1796498538916"
 }
