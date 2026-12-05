@@ -1,10 +1,188 @@
 {
-  "kind": "event",
+  "revision": 1,
   "schema": 2,
-  "revision": 1796498538916,
-  "event": {
-    "id": "rehearsal-demo",
-    "name": "리허설 예시 대회(가짜 데이터)"
+  "kit": {
+    "version": "0.3.0"
   },
-  "marker": "1796498538916"
+  "config_hash": "1c833b63c94b0062",
+  "event": {
+    "id": "rehearsal",
+    "name": "SimpleHackathon 리허설",
+    "timezone": "Asia/Seoul",
+    "locale": "ko",
+    "organizers": []
+  },
+  "site": {
+    "links": [],
+    "google_client_id": "185081522374-shnfcjk2hb64avin4ic2it3iblssb9dg.apps.googleusercontent.com"
+  },
+  "schedule": {
+    "recruit": {
+      "open": "2026-12-06T03:45:00+09:00",
+      "close": "2026-12-09T04:45:00+09:00"
+    },
+    "sessions": [],
+    "main": {
+      "start": "2026-12-13T04:45:00+09:00",
+      "end": "2026-12-14T04:45:00+09:00",
+      "submit_deadline": "2026-12-13T23:45:00+09:00"
+    }
+  },
+  "tracks": {
+    "hackathon": {
+      "id": "H",
+      "name": "해커톤",
+      "aliases": [
+        "해커톤"
+      ],
+      "teams": [
+        "11-20"
+      ],
+      "order": 1,
+      "divisions": [],
+      "division_mode": "auto",
+      "division_as_of": "team_lock",
+      "unit": "team",
+      "prizes": [],
+      "team_size": {
+        "min": 2,
+        "max": 6
+      }
+    },
+    "assignment": {
+      "id": "A",
+      "name": "구현과제",
+      "aliases": [
+        "구현과제",
+        "구현 과제"
+      ],
+      "teams": [
+        "01-10"
+      ],
+      "order": 2,
+      "divisions": [],
+      "division_mode": "auto",
+      "division_as_of": "team_lock",
+      "unit": "team",
+      "prizes": [],
+      "submit_deadline": "2026-12-13T22:45:00+09:00",
+      "team_size": {
+        "min": 2,
+        "max": 6
+      }
+    }
+  },
+  "divisions": {},
+  "intake": {
+    "identity": {
+      "google_login": "required",
+      "one_per_account": true,
+      "email_domains": [],
+      "hosted_domains": [],
+      "github": {
+        "required": true,
+        "verify": "format"
+      }
+    },
+    "eligibility": [],
+    "fields": [
+      {
+        "key": "성함",
+        "type": "text",
+        "required": true,
+        "max": 50,
+        "section": "기본 정보",
+        "roster": "name"
+      },
+      {
+        "key": "연락처",
+        "type": "tel",
+        "required": true,
+        "section": "기본 정보"
+      },
+      {
+        "key": "GitHub 아이디",
+        "type": "github",
+        "required": true,
+        "section": "GitHub",
+        "roster": "github_login"
+      },
+      {
+        "key": "팀 보유 여부 및 팀원",
+        "type": "textarea",
+        "required": true,
+        "section": "팀",
+        "roster": "team_hint"
+      }
+    ],
+    "consents": []
+  },
+  "scoring": {
+    "criteria": [
+      {
+        "key": "idea",
+        "name": "문제 정의 · 아이디어",
+        "weight": 1,
+        "max": 25
+      },
+      {
+        "key": "done",
+        "name": "완성도",
+        "weight": 1,
+        "max": 25
+      },
+      {
+        "key": "ux",
+        "name": "사용자 경험",
+        "weight": 1,
+        "max": 25
+      },
+      {
+        "key": "arch",
+        "name": "구조적 이해",
+        "weight": 1,
+        "max": 25
+      }
+    ],
+    "inputStep": 0.01,
+    "judgeAggregate": {
+      "method": "mean"
+    },
+    "requireComplete": true,
+    "components": {
+      "judge": 1
+    },
+    "popularNormalize": {
+      "method": "share_of_max"
+    },
+    "formula": null,
+    "precision": 2,
+    "tieBreak": [],
+    "rankGroups": [
+      "track",
+      "division"
+    ],
+    "overrides": []
+  },
+  "modules": {
+    "apply": true,
+    "submit": true,
+    "judge": true
+  },
+  "addons": {},
+  "privacy": {
+    "purpose": "참가 신청 확인, 팀 편성, 심사와 시상 연락",
+    "items": [
+      "email",
+      "성함",
+      "연락처",
+      "GitHub 아이디",
+      "팀 보유 여부 및 팀원"
+    ],
+    "retention": {
+      "days_after_event": 30
+    },
+    "refusal": "동의하지 않으면 참가 신청을 할 수 없습니다.",
+    "contact": "운영진 메일"
+  }
 }
