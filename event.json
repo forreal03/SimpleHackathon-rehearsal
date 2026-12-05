@@ -1,0 +1,7 @@
+{
+  "kind": "event",
+  "schema": 2,
+  "revision": 0,
+  "event": { "id": "rehearsal-demo", "name": "리허설 예시 대회(가짜 데이터)" },
+  "marker": "0"
+}
