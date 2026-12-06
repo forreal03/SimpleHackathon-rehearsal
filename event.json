@@ -1,10 +1,10 @@
 {
-  "revision": 2,
+  "revision": 3,
   "schema": 2,
   "kit": {
-    "version": "0.3.0"
+    "version": "0.4.0"
   },
-  "config_hash": "9cffd3d64c33d5db",
+  "config_hash": "eca7ec467af910bd",
   "event": {
     "id": "rehearsal",
     "name": "SimpleHackathon 리허설",
@@ -18,14 +18,14 @@
   },
   "schedule": {
     "recruit": {
-      "open": "2026-12-06T04:13:00+09:00",
-      "close": "2026-12-09T05:13:00+09:00"
+      "open": "2026-12-07T00:15:00+09:00",
+      "close": "2026-12-10T01:15:00+09:00"
     },
     "sessions": [],
     "main": {
-      "start": "2026-12-13T05:13:00+09:00",
-      "end": "2026-12-14T05:13:00+09:00",
-      "submit_deadline": "2026-12-14T00:13:00+09:00"
+      "start": "2026-12-14T01:15:00+09:00",
+      "end": "2026-12-15T01:15:00+09:00",
+      "submit_deadline": "2026-12-14T20:15:00+09:00"
     }
   },
   "tracks": {
@@ -65,7 +65,7 @@
       "division_as_of": "team_lock",
       "unit": "team",
       "prizes": [],
-      "submit_deadline": "2026-12-13T23:13:00+09:00",
+      "submit_deadline": "2026-12-14T19:15:00+09:00",
       "team_size": {
         "min": 2,
         "max": 6
